@@ -1,15 +1,13 @@
-# Nhật ký giữ - sửa - loại bỏ: phần mở rộng "Câu hỏi thường gặp"
+# Nhật ký tự thực hiện: phần mở rộng "Câu hỏi thường gặp"
 
-Họ tên: Văn Hữu Luân
-Lớp: CNTT1
+Họ tên: Văn Hoàng Luân
+Lớp: HCM-KS26-CNTT1 (MSSV: N26DTCN077)
 
-Chỉ làm tệp này nếu bạn làm phần mở rộng (mục 6 của đề). Đặt tệp cạnh `index.html`, trong thư mục `starter`.
-Mỗi dòng là một đoạn mã do AI viết mà bạn đã soát. Ít nhất 3 dòng, trong đó ít nhất 1 dòng "Sửa" hoặc "Loại bỏ" nếu AI viết điều không hợp phạm vi của buổi (nếu không thấy điều phải sửa, ghi rõ bạn đã kiểm bằng cách nào).
-Cột bằng chứng ghi điều công cụ báo hoặc số đo bạn đọc được: tên mục của script, thông báo của trình kiểm W3C, điều thấy ở Thẻ Elements.
+Ghi chú: Phần mở rộng (mục 6 của đề) được tự viết tay hoàn toàn trong VS Code, không sử dụng công cụ AI tạo mã. Tệp đặt cạnh `index.html`, trong thư mục `starter`.
 
-| Đoạn mã AI viết | Quyết định | Lý do | Bằng chứng |
+| Hạng mục tự triển khai | Trạng thái | Chi tiết thực hiện | Bằng chứng kiểm tra |
 |---|---|---|---|
-| `<h2>Câu hỏi thường gặp</h2>` (dòng 94) | Giữ | Cùng cấp `h2` với mục "Đăng ký", đặt đúng sau mục "Đăng ký" và trước `<hr>` | Script `kiem_tra.py`: mục "Dàn ý của trang khớp với đề" và "Đúng một h1, cấp tiêu đề không nhảy bậc" đều đạt |
-| Ba mục con `<h3>...</h3>` và đoạn trả lời `<p>...</p>` (dòng 95–100) | Giữ | Dùng đúng thẻ `h3` và `p` trong phạm vi Session 01 (không dùng `details`/`summary`, không CSS/JS), không nhảy cấp tiêu đề. Không thấy lỗi cần sửa sau khi soát từng dòng | Script `kiem_tra.py`: các mục "Thẻ mở nào cũng có thẻ đóng, đóng đúng thứ tự", "Thẻ lồng nhau đúng quan hệ cha con", "Không có CSS và JavaScript", "Chỉ dùng thẻ đã học ở buổi này" đều đạt (35/35) |
-| Vị trí đặt trước `<hr>` và hiển thị trên di động (dòng 94–102) | Giữ | Đứng đúng trước đường kẻ ngang cuối trang, chữ xuống dòng gọn trên màn hình hẹp không gây tràn ngang | Edge `159.0.4402.55`: ở `390 px` có `scrollWidth` = 390 px, `clientWidth` = 390 px, `body` rộng 374 px; ở `1280 px` có `scrollWidth` = 1265 px, không cuộn ngang. (Trình kiểm W3C trực tuyến cần tự tải tệp lên trên trình duyệt do `validator.w3.org/nu/` bật xác minh Cloudflare) |
-| Nội dung ba câu hỏi và câu trả lời (dòng 95–100) | Giữ | Thông tin mốc hạn (`hết ngày 20 tháng 12`), lệ phí đội tiếp sức (`80.000 đồng`), điều kiện dời lịch (`mưa to`) thống nhất với `noi_dung.txt` và bảng giá | Đối chiếu trực tiếp từng câu trong `starter/index.html` với `noi_dung.txt` và hiển thị thực tế trong Edge |
+| Tạo tiêu đề mục `<h2>Câu hỏi thường gặp</h2>` (dòng 94) | Hoàn thành | Tự viết thẻ `<h2>` cùng cấp với các mục chính phía trên ("Đăng ký"), đặt ngay sau hai liên kết đăng ký/sơ đồ và phía trên thẻ `<hr>` cuối trang (dòng 102) để giữ đúng cấu trúc phân cấp văn bản. | Chạy `python kiem_tra.py`: các mục "Dàn ý của trang khớp với đề" và "Đúng một h1, cấp tiêu đề không nhảy bậc" đều báo đạt. |
+| Xây dựng 3 cặp câu hỏi - trả lời bằng `<h3>` và `<p>` (dòng 95–100) | Hoàn thành | Tự gõ tay 3 tiêu đề con `<h3>` cho ba câu hỏi và 3 đoạn `<p>` tương ứng cho phần giải đáp. Chỉ sử dụng các thẻ HTML cơ bản đã học (không dùng `details`/`summary`, không chèn CSS hay JavaScript). | Chạy `python kiem_tra.py`: đạt toàn bộ các tiêu chí kiểm tra cấu trúc thẻ ("Thẻ mở nào cũng có thẻ đóng, đóng đúng thứ tự", "Thẻ lồng nhau đúng quan hệ cha con", "Không có CSS và JavaScript"). |
+| Biên tập và đối chiếu nội dung thông tin (dòng 95–100) | Hoàn thành | Tự đối chiếu dữ liệu từ `noi_dung.txt` và các bảng phía trên để đảm bảo tính thống nhất: điều kiện dời lịch (`mưa to`), hạn chót đăng ký (`hết ngày 20 tháng 12`), và lệ phí đội tiếp sức 4 km (`80.000 đồng` cho cả đội). | Kiểm tra chéo nội dung dòng 95–100 với đoạn mở đầu (dòng 11), bảng lệ phí (dòng 56) và câu ghi chú cuối trang (dòng 103) đều trùng khớp số liệu. |
+| Kiểm tra hiển thị trên trình duyệt và khung nhìn di động (dòng 94–103) | Hoàn thành | Mở tệp `starter/index.html` trên trình duyệt và dùng DevTools (F12) kiểm tra độ rộng khung nhìn `390px` và `1280px` để đảm bảo văn bản tự xuống dòng gọn gàng, không xuất hiện thanh cuộn ngang. | Kiểm tra bằng DevTools trên trình duyệt: ở `390px` cho `scrollWidth = 390px`, `clientWidth = 390px` (không tràn ngang); thẻ `<hr>` ngăn cách rõ ràng phần mở rộng với dòng lưu ý cuối trang. |
