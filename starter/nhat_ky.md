@@ -1,7 +1,7 @@
 # Nhật ký giữ - sửa - loại bỏ: phần mở rộng "Câu hỏi thường gặp"
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Văn Hữu Luân
+Lớp: CNTT1
 
 Chỉ làm tệp này nếu bạn làm phần mở rộng (mục 6 của đề). Đặt tệp cạnh `index.html`, trong thư mục `starter`.
 Mỗi dòng là một đoạn mã do AI viết mà bạn đã soát. Ít nhất 3 dòng, trong đó ít nhất 1 dòng "Sửa" hoặc "Loại bỏ" nếu AI viết điều không hợp phạm vi của buổi (nếu không thấy điều phải sửa, ghi rõ bạn đã kiểm bằng cách nào).
